@@ -16,3 +16,4 @@ Requiere un plan de pago de Claude (Pro o superior).
 | Plugin | Para qué sirve |
 | --- | --- |
 | valydo-webinars | Crear tu funnel de webinar en Systeme.io a partir de la plantilla de Valydo |
+| valydo-eos | EOS, tu Consultor de Crecimiento con IA (con tu código de acceso), y el Editor de Reels para editar tus vídeos con Claude |
