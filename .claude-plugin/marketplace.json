@@ -13,7 +13,7 @@
     {
       "name": "valydo-eos",
       "source": "./plugins/valydo-eos",
-      "description": "Eos, tu Consultor de Crecimiento con IA de Escuela Valydo: te acompaña con el método Valydo para vender tu conocimiento online. Necesitas tu código de acceso de Valydo."
+      "description": "Eos, tu Consultor de Crecimiento con IA de Escuela Valydo: te acompaña con el método Valydo para vender tu conocimiento online (necesitas tu código de acceso de Valydo). Incluye el Editor de Reels para editar tus vídeos con Claude."
     }
   ]
 }
